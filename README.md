@@ -6,7 +6,7 @@ Bienvenido a mi primer repositorio de GitHub.
 
 Este es un proyecto de prueba para aprender a usar Git y abrir Pull Requests.
 
-## Como usar
+## Cómo usar
 
 ```bash
 git clone https://github.com/yoelaba/primer-proyecto.git
